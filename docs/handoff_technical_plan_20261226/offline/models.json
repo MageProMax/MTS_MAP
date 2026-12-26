@@ -1,0 +1,269 @@
+{
+  "scope": "Public model for small fixed 2D cases only. 1 means absent. Distance entries are [metres to A, metres to B]. Null denotes no path or no B in the case.",
+  "revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "variables": {
+    "D": 43,
+    "X": 43,
+    "Y": 44,
+    "Z": 216,
+    "F": "synthetic barrier, structural map only"
+  },
+  "tables": {
+    "gates_45": {
+      "variables": "XYZ",
+      "radius_m": 0.45,
+      "points": {
+        "P": [
+          11.625,
+          -13.075
+        ],
+        "A": [
+          -0.8,
+          -17.4
+        ]
+      },
+      "distances": {
+        "000": [
+          17.5296,
+          null
+        ],
+        "001": [
+          17.5296,
+          null
+        ],
+        "010": [
+          17.5296,
+          null
+        ],
+        "011": [
+          17.5296,
+          null
+        ],
+        "100": [
+          17.0368,
+          null
+        ],
+        "101": [
+          17.0368,
+          null
+        ],
+        "110": [
+          17.0368,
+          null
+        ],
+        "111": [
+          17.0368,
+          null
+        ]
+      }
+    },
+    "gates_60": {
+      "variables": "XYZ",
+      "radius_m": 0.6,
+      "points": {
+        "P": [
+          11.625,
+          -13.075
+        ],
+        "A": [
+          -0.8,
+          -17.4
+        ]
+      },
+      "distances": {
+        "000": [
+          null,
+          null
+        ],
+        "001": [
+          null,
+          null
+        ],
+        "010": [
+          57.1943,
+          null
+        ],
+        "011": [
+          57.0479,
+          null
+        ],
+        "100": [
+          58.3579,
+          null
+        ],
+        "101": [
+          58.2115,
+          null
+        ],
+        "110": [
+          57.1943,
+          null
+        ],
+        "111": [
+          57.0479,
+          null
+        ]
+      }
+    },
+    "gates_65": {
+      "variables": "XYZ",
+      "radius_m": 0.65,
+      "points": {
+        "P": [
+          11.625,
+          -13.075
+        ],
+        "A": [
+          -0.8,
+          -17.4
+        ]
+      },
+      "distances": {
+        "000": [
+          null,
+          null
+        ],
+        "001": [
+          null,
+          null
+        ],
+        "010": [
+          null,
+          null
+        ],
+        "011": [
+          57.4307,
+          null
+        ],
+        "100": [
+          null,
+          null
+        ],
+        "101": [
+          58.6772,
+          null
+        ],
+        "110": [
+          null,
+          null
+        ],
+        "111": [
+          57.4307,
+          null
+        ]
+      }
+    },
+    "drum_45": {
+      "variables": "D",
+      "radius_m": 0.45,
+      "points": {
+        "P": [
+          8.9,
+          -13.6
+        ],
+        "A": [
+          17.5,
+          -17.4
+        ],
+        "B": [
+          11.625,
+          -13.075
+        ]
+      },
+      "distances": {
+        "0": [
+          11.6092,
+          3.0314
+        ],
+        "1": [
+          11.6092,
+          3.0314
+        ]
+      }
+    },
+    "drum_60": {
+      "variables": "D",
+      "radius_m": 0.6,
+      "points": {
+        "P": [
+          8.9,
+          -13.6
+        ],
+        "A": [
+          17.5,
+          -17.4
+        ],
+        "B": [
+          11.625,
+          -13.075
+        ]
+      },
+      "distances": {
+        "0": [
+          null,
+          3.1556
+        ],
+        "1": [
+          12.9376,
+          3.1556
+        ]
+      }
+    },
+    "barrier_45": {
+      "variables": "F",
+      "radius_m": 0.45,
+      "points": {
+        "P": [
+          10.9,
+          10.0
+        ],
+        "A": [
+          6.0,
+          9.0
+        ],
+        "B": [
+          11.0,
+          8.0
+        ]
+      },
+      "distances": {
+        "1": [
+          5.3142,
+          2.0414
+        ],
+        "0": [
+          5.3142,
+          2.0414
+        ]
+      }
+    },
+    "barrier_60": {
+      "variables": "F",
+      "radius_m": 0.6,
+      "points": {
+        "P": [
+          10.9,
+          10.0
+        ],
+        "A": [
+          6.0,
+          9.0
+        ],
+        "B": [
+          11.0,
+          8.0
+        ]
+      },
+      "distances": {
+        "1": [
+          17.0861,
+          2.0414
+        ],
+        "0": [
+          null,
+          2.0414
+        ]
+      }
+    }
+  }
+}

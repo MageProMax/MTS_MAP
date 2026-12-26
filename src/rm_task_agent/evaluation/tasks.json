@@ -1,0 +1,297 @@
+{
+  "version": "p1-v1",
+  "evaluation_time": 11.0,
+  "catalog": {
+    "ok": true,
+    "status": "ok",
+    "map_id": "benchmark",
+    "frame_id": "map",
+    "historical": false,
+    "session_id": "benchmark",
+    "results": [
+      {
+        "kind": "region",
+        "evidence_id": "benchmark:1:region:east_workspace",
+        "observed_at": 10.0,
+        "valid_until": 12.0,
+        "alignment": {
+          "valid": true
+        },
+        "source": "manual_fixture",
+        "fact": {
+          "id": "east_workspace",
+          "label": "workspace",
+          "aliases": [
+            "工作区",
+            "会议区"
+          ],
+          "risk": 0.1,
+          "traversability": "normal",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "kind": "region",
+        "evidence_id": "benchmark:1:region:west_storage",
+        "observed_at": 10.0,
+        "valid_until": 12.0,
+        "alignment": {
+          "valid": true
+        },
+        "source": "manual_fixture",
+        "fact": {
+          "id": "west_storage",
+          "label": "storage",
+          "aliases": [
+            "储物区",
+            "柜体区"
+          ],
+          "risk": 0.35,
+          "traversability": "normal",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "kind": "region",
+        "evidence_id": "benchmark:1:region:central_passage",
+        "observed_at": 10.0,
+        "valid_until": 12.0,
+        "alignment": {
+          "valid": true
+        },
+        "source": "manual_fixture",
+        "fact": {
+          "id": "central_passage",
+          "label": "passage",
+          "aliases": [
+            "中央通道",
+            "走廊"
+          ],
+          "risk": 0.05,
+          "traversability": "normal",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "kind": "entity",
+        "evidence_id": "benchmark:1:entity:box_obstacle",
+        "observed_at": 10.0,
+        "valid_until": 12.0,
+        "alignment": {
+          "valid": true
+        },
+        "source": "gazebo_ground_truth_fixture",
+        "fact": {
+          "id": "box_obstacle",
+          "label": "box",
+          "aliases": [
+            "箱子"
+          ],
+          "risk": 0.7,
+          "visible": true,
+          "dynamic": false,
+          "radius": 0.55,
+          "pose": {
+            "position": [
+              6,
+              6,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "single",
+      "instruction": "去工作区",
+      "expected_status": "plan",
+      "expected_steps": [
+        [
+          "go_region",
+          "east_workspace"
+        ]
+      ],
+      "start_available": true
+    },
+    {
+      "id": "alias",
+      "instruction": "前往柜体区",
+      "expected_status": "plan",
+      "expected_steps": [
+        [
+          "go_region",
+          "west_storage"
+        ]
+      ],
+      "start_available": true
+    },
+    {
+      "id": "two",
+      "instruction": "先去工作区，再去储物区",
+      "expected_status": "plan",
+      "expected_steps": [
+        [
+          "go_region",
+          "east_workspace"
+        ],
+        [
+          "go_region",
+          "west_storage"
+        ]
+      ],
+      "start_available": true
+    },
+    {
+      "id": "reverse",
+      "instruction": "先去储物区，再去工作区",
+      "expected_status": "plan",
+      "expected_steps": [
+        [
+          "go_region",
+          "west_storage"
+        ],
+        [
+          "go_region",
+          "east_workspace"
+        ]
+      ],
+      "start_available": true
+    },
+    {
+      "id": "three",
+      "instruction": "去工作区，然后去中央通道，最后去储物区",
+      "expected_status": "plan",
+      "expected_steps": [
+        [
+          "go_region",
+          "east_workspace"
+        ],
+        [
+          "go_region",
+          "central_passage"
+        ],
+        [
+          "go_region",
+          "west_storage"
+        ]
+      ],
+      "start_available": true
+    },
+    {
+      "id": "return",
+      "instruction": "先去储物区，再返回起点",
+      "expected_status": "plan",
+      "expected_steps": [
+        [
+          "go_region",
+          "west_storage"
+        ],
+        [
+          "return_start",
+          "east_workspace"
+        ]
+      ],
+      "start_available": true
+    },
+    {
+      "id": "object",
+      "instruction": "前往箱子附近",
+      "expected_status": "plan",
+      "expected_steps": [
+        [
+          "go_object",
+          "box_obstacle"
+        ]
+      ],
+      "start_available": true
+    },
+    {
+      "id": "missing",
+      "instruction": "去厨房",
+      "expected_status": "clarify",
+      "expected_steps": [],
+      "start_available": true
+    },
+    {
+      "id": "ambiguous",
+      "instruction": "去那边",
+      "expected_status": "clarify",
+      "expected_steps": [],
+      "start_available": true
+    },
+    {
+      "id": "avoid",
+      "instruction": "去工作区，但要避开人群",
+      "expected_status": "clarify",
+      "expected_steps": [],
+      "start_available": true
+    },
+    {
+      "id": "unsupported",
+      "instruction": "去工作区等十秒再去储物区",
+      "expected_status": "clarify",
+      "expected_steps": [],
+      "start_available": true
+    },
+    {
+      "id": "no_start",
+      "instruction": "返回起点",
+      "expected_status": "clarify",
+      "expected_steps": [],
+      "start_available": false
+    }
+  ]
+}

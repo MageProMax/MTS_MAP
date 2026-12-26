@@ -1,0 +1,109 @@
+{
+  "scope": "One offline 2D projection. Areas of centre cells, not probabilities, trials, travel or perception. Keep endpoints fixed. Only the presence of enumerated drums changes.",
+  "source_sha256": "13df10d4c5923f5ad10b2c5983f50b0d70d36acf9eabcfb5613175d87941f04c",
+  "map_revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "A_S0": [
+    -0.8,
+    -17.4
+  ],
+  "empty_radius_m": 0.45,
+  "loaded_radius_m": 0.55,
+  "uncertainty_m": 0.05,
+  "resolution_m": 0.05,
+  "by_radius": [
+    {
+      "radius_m": 0.45,
+      "target_clear": true,
+      "eligible_cells": 230320,
+      "disconnected": 0
+    },
+    {
+      "radius_m": 0.5,
+      "target_clear": true,
+      "eligible_cells": 214564,
+      "disconnected": 7260
+    },
+    {
+      "radius_m": 0.55,
+      "target_clear": true,
+      "eligible_cells": 199531,
+      "disconnected": 8565
+    },
+    {
+      "radius_m": 0.6,
+      "target_clear": true,
+      "eligible_cells": 182407,
+      "disconnected": 7971
+    },
+    {
+      "radius_m": 0.65,
+      "target_clear": true,
+      "eligible_cells": 167853,
+      "disconnected": 41588
+    }
+  ],
+  "empty_reachable": {
+    "cells": 230320,
+    "square_m": 575.8
+  },
+  "empty_reachable_and_loaded_endpoint_clear": {
+    "cells": 199531,
+    "square_m": 498.8275
+  },
+  "disconnected_after_loading": {
+    "cells": 8565,
+    "square_m": 21.4125
+  },
+  "recoverable_removing_one": {
+    "cells": 7465,
+    "square_m": 18.6625
+  },
+  "drums_total": 75,
+  "single_drums_restoring_cells": {
+    "42": 2352,
+    "43": 2352,
+    "44": 2352,
+    "175": 86,
+    "184": 3,
+    "197": 61,
+    "205": 1,
+    "206": 29,
+    "208": 1,
+    "214": 29,
+    "227": 2352,
+    "271": 2660,
+    "293": 1,
+    "300": 2251,
+    "313": 3,
+    "316": 18
+  },
+  "pairs_total": 2775,
+  "pairs_with_joint_only_effect": 0,
+  "recoverable_by_pair_but_not_either_member": {
+    "cells": 0,
+    "square_m": 0.0
+  },
+  "recoverable_by_pair_but_no_single_drum": {
+    "cells": 0,
+    "square_m": 0.0
+  },
+  "top_pairs": [],
+  "selected_witness": null,
+  "specific_transfer": {
+    "single_drum_alternatives_m": {
+      "42": 11.4577,
+      "43": 12.6962,
+      "44": 11.6154,
+      "227": 11.264
+    },
+    "P": [
+      8.9,
+      -13.6
+    ],
+    "destination": [
+      17.5,
+      -17.4
+    ],
+    "single_others_count": 71
+  }
+}

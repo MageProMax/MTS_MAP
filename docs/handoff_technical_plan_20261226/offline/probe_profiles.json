@@ -1,0 +1,61 @@
+{
+  "scope": "In-memory, static structural map only. Not a live footprint switch.",
+  "source_revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "profiles": [
+    {
+      "radius_m": 0.45,
+      "envelope_m": 0.5,
+      "gate_min_m": 1.070711,
+      "metric_mask_cells": 453241,
+      "invalid_portal_anchors": [],
+      "topology_revision": "759ca83ba27580357208de46c27946bb19ae46db3b482ce225380a1ef819d68b",
+      "nodes": 505,
+      "edges": 919,
+      "components": 7,
+      "entrance_count": 31,
+      "costmaps": {
+        "global_costmap": {
+          "robot_radius_m": 0.5,
+          "footprint_padding_m": 0.02,
+          "inflation_radius_m": 0.8
+        },
+        "local_costmap": {
+          "robot_radius_m": 0.5,
+          "footprint_padding_m": 0.02,
+          "inflation_radius_m": 0.8
+        }
+      },
+      "planner_motion_model": "VON_NEUMANN"
+    },
+    {
+      "radius_m": 0.55,
+      "envelope_m": 0.6,
+      "gate_min_m": 1.270711,
+      "metric_mask_cells": 431607,
+      "invalid_portal_anchors": [
+        "door_d1"
+      ],
+      "topology_error": "portal has insufficient clearance: door_d1"
+    },
+    {
+      "radius_m": 0.6,
+      "envelope_m": 0.65,
+      "gate_min_m": 1.370711,
+      "metric_mask_cells": 420153,
+      "invalid_portal_anchors": [
+        "door_d1"
+      ],
+      "topology_error": "portal has insufficient clearance: door_d1"
+    },
+    {
+      "radius_m": 0.65,
+      "envelope_m": 0.7,
+      "gate_min_m": 1.470711,
+      "metric_mask_cells": 409198,
+      "invalid_portal_anchors": [
+        "door_d1"
+      ],
+      "topology_error": "portal has insufficient clearance: door_d1"
+    }
+  ]
+}

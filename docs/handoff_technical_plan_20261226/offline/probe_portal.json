@@ -1,0 +1,45 @@
+{
+  "scope": "Synthetic unit fixture only. Not a sensor or collision experiment.",
+  "native_radius_m": 0.2,
+  "example_loaded_radius_m": 0.5,
+  "example_low_band_threshold_m": 1.1414,
+  "monitoring": [
+    {
+      "t": 10.4,
+      "state": "open",
+      "blocked": false,
+      "clear_m": 1.4,
+      "revision": "9399f4bd4f9467ea27347c9d35149b86abb788e330547080d8ea23a25f536e01"
+    },
+    {
+      "t": 12.4,
+      "state": "open",
+      "blocked": false,
+      "clear_m": 1.0,
+      "revision": "9399f4bd4f9467ea27347c9d35149b86abb788e330547080d8ea23a25f536e01"
+    }
+  ],
+  "retained_at_t20": {
+    "state": "open",
+    "visible": false,
+    "observed_at": 12.4
+  },
+  "region_catalog_has_width": false,
+  "upper_bands": {
+    "heights_m": [
+      0.2,
+      0.6,
+      1.05,
+      1.45
+    ],
+    "n_columns": 15,
+    "measured_at_gate_per_height": [
+      0,
+      0,
+      15,
+      15
+    ],
+    "state": "open"
+  },
+  "unchanged_revision": true
+}

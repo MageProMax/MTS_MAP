@@ -1,0 +1,3 @@
+#!/usr/bin/python3
+from rm_semantic_navigation.risk_node import main
+main()

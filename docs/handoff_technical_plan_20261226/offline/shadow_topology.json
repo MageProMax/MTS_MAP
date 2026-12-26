@@ -1,0 +1,72 @@
+{
+  "scope": "Static structural grid. Offline conservative experiment only, no dynamic clutter or actuation.",
+  "source_revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "d1_registered": [
+    16.25,
+    14.0
+  ],
+  "d1_cell_center": [
+    16.275,
+    14.024999999999999
+  ],
+  "d1_cell_clearance_m": 0.614645,
+  "d1_max_nominal_radius_m": 0.529289,
+  "registry_after": [
+    "door_d1"
+  ],
+  "original_45_nodes_and_edges_match": true,
+  "example_P": [
+    11.625,
+    -13.075
+  ],
+  "example_A": [
+    -0.8,
+    -17.4
+  ],
+  "profiles": [
+    {
+      "radius_m": 0.45,
+      "d1": "REGISTERED_ANCHOR",
+      "d1_envelope_valid": true,
+      "protected_extra_cells": 0,
+      "manual_close_upper_gate_cells": 0,
+      "nodes": 505,
+      "edges_validated": 919,
+      "components": 7,
+      "example_pair_connected_on_structural_grid": true
+    },
+    {
+      "radius_m": 0.55,
+      "d1": "UNVERIFIED_FOR_PROFILE",
+      "d1_envelope_valid": false,
+      "protected_extra_cells": 96,
+      "manual_close_upper_gate_cells": 0,
+      "nodes": 473,
+      "edges_validated": 856,
+      "components": 5,
+      "example_pair_connected_on_structural_grid": true
+    },
+    {
+      "radius_m": 0.6,
+      "d1": "UNVERIFIED_FOR_PROFILE",
+      "d1_envelope_valid": false,
+      "protected_extra_cells": 70,
+      "manual_close_upper_gate_cells": 0,
+      "nodes": 471,
+      "edges_validated": 850,
+      "components": 5,
+      "example_pair_connected_on_structural_grid": true
+    },
+    {
+      "radius_m": 0.65,
+      "d1": "UNVERIFIED_FOR_PROFILE",
+      "d1_envelope_valid": false,
+      "protected_extra_cells": 64,
+      "manual_close_upper_gate_cells": 0,
+      "nodes": 468,
+      "edges_validated": 843,
+      "components": 5,
+      "example_pair_connected_on_structural_grid": true
+    }
+  ]
+}

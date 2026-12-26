@@ -1,0 +1,34 @@
+{
+  "world": "navigation_lab_dynamic",
+  "doors": [
+    {
+      "id": "D1",
+      "model": "door_D1",
+      "hinge": [
+        15.55,
+        14.0,
+        0
+      ],
+      "width": 1.4,
+      "height": 2.25,
+      "thickness": 0.1,
+      "open_angle": 1.5707963267948966,
+      "default_open": true
+    },
+    {
+      "id": "D2",
+      "model": "door_D2",
+      "hinge": [
+        -9.8,
+        16.4,
+        0
+      ],
+      "width": 1.2,
+      "height": 2.25,
+      "thickness": 0.1,
+      "open_angle": 1.5707963267948966,
+      "default_open": true
+    }
+  ],
+  "people": []
+}

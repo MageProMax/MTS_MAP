@@ -1,0 +1,60 @@
+schema_version: '1.0'
+map_id: custom_room_v1
+frame_id: map
+# Authored against the paired default room map, not measured registration
+# accuracy. Changing either geometry or PCD requires reviewing/rebinding labels.
+binding:
+  method: map_native_annotations
+  metric_revision: 29bcbb4923e45cc25a97f8c696359a9ff2ea0532988b05b5d0c418f5529b62fd
+  pcd_sha256: be155b4b994b11171d79a645e6a2aef23c766a288d52b5d08e4cdded699bf6ad
+  position_uncertainty_m: 0.05
+  source: reviewed_existing_room_regions_in_paired_map_frame
+regions:
+  - id: east_workspace
+    label: workspace
+    aliases: [工作区, 会议区, east room]
+    polygon: [[0.6, -2.0], [8.6, -2.0], [8.6, 4.3], [0.6, 4.3]]
+    risk: 0.10
+    traversability: normal
+    adjacent_to: [central_passage]
+  - id: west_storage
+    label: storage
+    aliases: [储物区, 柜体区, west storage]
+    # Restrict to the upper-left room: the former polygon straddled its wall.
+    polygon: [[-9.1, 0.6], [-6.5, 0.6], [-6.5, 4.2], [-9.1, 4.2]]
+    risk: 0.35
+    traversability: cautious
+  - id: central_passage
+    label: passage
+    aliases: [中央通道, 走廊, corridor]
+    polygon: [[-4.1, -2.7], [0.2, -2.7], [0.2, -0.1], [-4.1, -0.1]]
+    risk: 0.05
+    traversability: preferred
+    adjacent_to: [east_workspace]
+# Portals describe geometric openings, not detected physical door states.
+# polygon is a local approach area; gate_polygon is the cross-section to block.
+portals:
+  - id: northwest_entry
+    label: northwest_entry
+    aliases: [西北入口, 储物区入口]
+    position: [-9.55, 0.1]
+    polygon: [[-10.6,-1.0],[-8.5,-1.0],[-8.5,1.2],[-10.6,1.2]]
+    gate_polygon: [[-10.4,-0.05],[-8.65,-0.05],[-8.65,0.25],[-10.4,0.25]]
+    traversability: cautious
+    risk: 0.15
+  - id: southeast_entry
+    label: southeast_entry
+    aliases: [东南入口]
+    position: [7.7, -3.15]
+    polygon: [[6.7,-4.25],[8.7,-4.25],[8.7,-2.05],[6.7,-2.05]]
+    gate_polygon: [[6.8,-3.3],[8.5,-3.3],[8.5,-3.0],[6.8,-3.0]]
+    traversability: cautious
+    risk: 0.15
+entities:
+  - id: registered_cylinder
+    label: obstacle
+    aliases: [圆柱障碍物]
+    position: [-0.96, 0.72, 0.5]
+    radius: 0.5
+    risk: 0.7
+    traversability: cautious

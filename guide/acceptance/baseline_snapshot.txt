@@ -1,0 +1,22 @@
+SUITE src/rm_mts_map/test
+Ran 47 tests in 1.160s
+OK
+SUITE src/rm_semantic_memory/test
+Ran 20 tests in 0.029s
+OK
+SUITE src/rm_semantic_navigation/test
+Ran 21 tests in 0.031s
+OK
+SUITE src/rm_task_agent/test
+Ran 27 tests in 0.025s
+OK
+SUITE src/rm_visual_perception/test
+Ran 13 tests in 0.002s
+OK
+SUITE tools/test
+Ran 24 tests in 0.303s
+OK
+SUITE docs/handoff_technical_plan_20261226/offline
+Ran 12 tests in 0.033s
+OK
+BASELINE_OK (legacy tests + offline examples only)

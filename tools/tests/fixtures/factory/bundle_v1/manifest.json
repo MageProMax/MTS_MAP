@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "map_id": "map_fire_v1",
+  "map_version": {
+    "map_uuid": "d95a11d4d086dd8ec850f8c252a34a1dd2b753751d7fbd746cdb4f402e8fe6e0",
+    "metric_revision": "c60d447db53629e9077c6bf37b7395ba03be79dfbbc7904674f0aed20d71b35a",
+    "semantic_revision": "457cf05f94516ffe364ae539c2bbb9ca6a684fe82ad37133aae3afeb1486a702",
+    "topology_revision": "57a5b4492ca0fb97dcb819c99b558e6e2b55d0b6a8a25cca3ef260924fa19ae8",
+    "revision": "ac2282bdc0bc86e98fc6d467a2dec5b8cded0712004730fde3a2678c2207a9d4"
+  },
+  "closed_portals": [],
+  "sources": {
+    "map_yaml": "src/rm_bnrobot_nav/maps/map_fire/map.yaml",
+    "map_yaml_sha256": "9d6eff7df7724dffe922d5916112467de8ea1fc6da0822dc18daf50068513244",
+    "image": "src/rm_bnrobot_nav/maps/map_fire/map.pgm",
+    "image_sha256": "6f70f028246ac8e8b0cb80ff2f3b264b9293f17fb11c1f438b7e3411ea1b1d4f",
+    "pcd": "src/rm_bnrobot_nav/maps/map_fire/map.pcd",
+    "pcd_sha256": "2966d73d953f5c6e4f723ad51d1158ad8541a3901aeba5880e56343fd76cafe2",
+    "annotations": "src/rm_bnrobot_nav/maps/map_fire/mts/annotations.yaml",
+    "annotations_sha256": "372cca741fedf36bf10ed32cfcf5bdf2591dc48f0cc668942518ddb6d73c938a"
+  },
+  "metric": {
+    "width": 800,
+    "height": 800,
+    "resolution": 0.05,
+    "origin": [
+      -20.0,
+      -20.0,
+      0.0
+    ],
+    "frame_id": "map"
+  },
+  "robot_radius_m": 0.45,
+  "node_spacing_m": 1.5,
+  "annotation_uncertainty_m": 0.05,
+  "files": {
+    "metric.npz": "d43381e003308005353a71bb9b24b46f268333002a8d8da6318ca19c6a81361b",
+    "semantic.json": "396e033e188f1c83ae44676d263e012b9445e7e472e23061dff16ed196682834",
+    "graph.json": "1c53b4346faa90e9b95c4e333f7c2d16a2b1a98c9852e1685f266567cf7be722"
+  },
+  "limitations": [
+    "PCD hash binding identifies an authored pair; it is not an independent registration-accuracy measurement",
+    "Traversability is based on a 2D circular footprint and known-free cells",
+    "Topology supports annotated gates; automatic nodes do not prove a visual door classification"
+  ]
+}

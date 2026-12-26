@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "map_id": "map_fire_v1",
+  "frame_id": "map",
+  "binding": {
+    "method": "map_native_annotations",
+    "metric_revision": "c60d447db53629e9077c6bf37b7395ba03be79dfbbc7904674f0aed20d71b35a",
+    "pcd_sha256": "2966d73d953f5c6e4f723ad51d1158ad8541a3901aeba5880e56343fd76cafe2",
+    "position_uncertainty_m": 0.05,
+    "source": "draft_manual_regions_and_geometric_openings_from_supplied_map_coordinates_not_visual_detection"
+  },
+  "regions": [
+    {
+      "id": "main_corridor",
+      "label": "main_corridor",
+      "aliases": [
+        "南北主通道"
+      ],
+      "polygon": [
+        [
+          -2.15,
+          -19.4
+        ],
+        [
+          2.15,
+          -19.4
+        ],
+        [
+          2.15,
+          19.4
+        ],
+        [
+          -2.15,
+          19.4
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    },
+    {
+      "id": "cross_corridor",
+      "label": "cross_corridor",
+      "aliases": [
+        "东西通道"
+      ],
+      "polygon": [
+        [
+          -19.4,
+          -2.15
+        ],
+        [
+          19.4,
+          -2.15
+        ],
+        [
+          19.4,
+          2.15
+        ],
+        [
+          -19.4,
+          2.15
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    },
+    {
+      "id": "warehouse",
+      "label": "warehouse",
+      "aliases": [
+        "仓储区"
+      ],
+      "polygon": [
+        [
+          -19.4,
+          2.5
+        ],
+        [
+          -2.5,
+          2.5
+        ],
+        [
+          -2.5,
+          16.0
+        ],
+        [
+          -19.4,
+          16.0
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    },
+    {
+      "id": "maze",
+      "label": "maze",
+      "aliases": [
+        "遮挡区"
+      ],
+      "polygon": [
+        [
+          2.5,
+          2.5
+        ],
+        [
+          19.4,
+          2.5
+        ],
+        [
+          19.4,
+          13.7
+        ],
+        [
+          2.5,
+          13.7
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    },
+    {
+      "id": "clearance_zone",
+      "label": "clearance_zone",
+      "aliases": [
+        "窄通道区"
+      ],
+      "polygon": [
+        [
+          -19.4,
+          -19.4
+        ],
+        [
+          -2.5,
+          -19.4
+        ],
+        [
+          -2.5,
+          -2.5
+        ],
+        [
+          -19.4,
+          -2.5
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    },
+    {
+      "id": "terrain_zone",
+      "label": "terrain_zone",
+      "aliases": [
+        "混合地形区"
+      ],
+      "polygon": [
+        [
+          2.5,
+          -19.4
+        ],
+        [
+          19.4,
+          -19.4
+        ],
+        [
+          19.4,
+          -2.5
+        ],
+        [
+          2.5,
+          -2.5
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    },
+    {
+      "id": "room_d1",
+      "label": "room_d1",
+      "aliases": [
+        "东北房间"
+      ],
+      "polygon": [
+        [
+          14.3,
+          14.2
+        ],
+        [
+          18.5,
+          14.2
+        ],
+        [
+          18.5,
+          18.3
+        ],
+        [
+          14.3,
+          18.3
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    },
+    {
+      "id": "room_d2",
+      "label": "room_d2",
+      "aliases": [
+        "西北房间"
+      ],
+      "polygon": [
+        [
+          -12.2,
+          16.6
+        ],
+        [
+          -7.3,
+          16.6
+        ],
+        [
+          -7.3,
+          18.8
+        ],
+        [
+          -12.2,
+          18.8
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    }
+  ],
+  "portals": [
+    {
+      "id": "door_d1",
+      "label": "door_d1",
+      "aliases": [
+        "东北房门"
+      ],
+      "position": [
+        16.25,
+        14.0
+      ],
+      "polygon": [
+        [
+          15.25,
+          13.0
+        ],
+        [
+          17.25,
+          13.0
+        ],
+        [
+          17.25,
+          15.0
+        ],
+        [
+          15.25,
+          15.0
+        ]
+      ],
+      "gate_polygon": [
+        [
+          15.55,
+          13.84
+        ],
+        [
+          16.95,
+          13.84
+        ],
+        [
+          16.95,
+          14.16
+        ],
+        [
+          15.55,
+          14.16
+        ]
+      ],
+      "risk": 0.0,
+      "traversability": "normal"
+    }
+  ],
+  "entities": [],
+  "notes": [
+    "Draft map-native labels, not visual perception results.",
+    "D2 opening is not a traversable portal at robot radius .45m plus .05m annotation uncertainty and cell margin; keep its room as an independent region/component.",
+    "Do not register initial fire locations, pedestrian paths or loose cartons as static prior objects for the unknown-obstacle test."
+  ]
+}

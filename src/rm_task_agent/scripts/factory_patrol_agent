@@ -1,0 +1,3 @@
+#!/usr/bin/python3
+from rm_task_agent.factory_patrol import main
+if __name__=='__main__':main()

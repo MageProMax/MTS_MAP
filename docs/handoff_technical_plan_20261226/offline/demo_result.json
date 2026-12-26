@@ -1,0 +1,110 @@
+{
+  "scope": "Offline model only. Equal binary prior, fixed distances, no robot, no sensor data. Expected rates refer to suggestions under stipulated models only.",
+  "assumptions": {
+    "start_at_P_s": 0,
+    "speed_mps": 0.4,
+    "load_s": 6.0,
+    "receipt_s": 4.0,
+    "normal_deadline_s": 240.0
+  },
+  "drum": {
+    "D_free": {
+      "action": "SUGGEST_A",
+      "evidence": "D=1",
+      "estimated_finish_s": 42.344
+    },
+    "D_present_authorized_B": {
+      "action": "SUGGEST_B",
+      "evidence": "D=0",
+      "estimated_finish_s": 17.889
+    },
+    "D_present_no_permission": {
+      "action": "HOLD_NO_PERMISSION",
+      "evidence": "D=0",
+      "estimated_finish_s": null
+    },
+    "D_present_no_receiving_confirmation": {
+      "action": "HOLD_B_NOT_READY",
+      "evidence": "D=0",
+      "estimated_finish_s": null
+    },
+    "D_present_receiving_confirmation_will_expire": {
+      "action": "HOLD_B_NOT_READY",
+      "evidence": "D=0",
+      "estimated_finish_s": null
+    },
+    "D_unknown": {
+      "action": "NEED_EVIDENCE",
+      "evidence": "",
+      "estimated_finish_s": null
+    },
+    "D_free_but_expires_before_use": {
+      "action": "NEED_EVIDENCE",
+      "evidence": "",
+      "estimated_finish_s": null
+    },
+    "A_late_even_though_B_fits": {
+      "action": "HOLD_LATE_A",
+      "evidence": "D=1",
+      "estimated_finish_s": null
+    }
+  },
+  "receipt_check": {
+    "arrival_no_signature": "INCOMPLETE",
+    "complete": "SIGNED_ON_TIME",
+    "wrong_recipient": "REJECTED"
+  },
+  "gates": {
+    "45": {
+      "equal_cost": {
+        "first": "SUGGEST_A",
+        "expected_suggest_rate": 1.0,
+        "expected_probe_s": 0.0
+      },
+      "far_cost_5": {
+        "first": "SUGGEST_A",
+        "expected_suggest_rate": 1.0,
+        "expected_probe_s": 0.0
+      },
+      "one_query": {
+        "first": "SUGGEST_A",
+        "expected_suggest_rate": 1.0,
+        "expected_probe_s": 0.0
+      }
+    },
+    "60": {
+      "equal_cost": {
+        "first": "CHECK_X",
+        "expected_suggest_rate": 0.75,
+        "expected_probe_s": 1.5
+      },
+      "far_cost_5": {
+        "first": "CHECK_X",
+        "expected_suggest_rate": 0.75,
+        "expected_probe_s": 1.5
+      },
+      "one_query": {
+        "first": "CHECK_X",
+        "expected_suggest_rate": 0.5,
+        "expected_probe_s": 1.0
+      }
+    },
+    "65": {
+      "equal_cost": {
+        "first": "CHECK_Z",
+        "expected_suggest_rate": 0.375,
+        "expected_probe_s": 1.75
+      },
+      "far_cost_5": {
+        "first": "CHECK_X",
+        "expected_suggest_rate": 0.375,
+        "expected_probe_s": 5.25
+      },
+      "one_query": {
+        "first": "DEFER",
+        "expected_suggest_rate": 0.0,
+        "expected_probe_s": 0.0
+      }
+    }
+  }
+}

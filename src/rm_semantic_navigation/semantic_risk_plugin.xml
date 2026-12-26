@@ -1,0 +1,5 @@
+<library path="rm_semantic_risk_layer">
+  <class name="rm_semantic_navigation::SemanticRiskLayer" type="rm_semantic_navigation::SemanticRiskLayer" base_class_type="nav2_costmap_2d::Layer">
+    <description>TTL semantic risk overlay preserving geometric obstacles and unknown cells.</description>
+  </class>
+</library>

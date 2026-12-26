@@ -1,0 +1,537 @@
+schema_version: '1.0'
+map_id: map_fire_factory_v3
+frame_id: map
+binding:
+  method: map_native_annotations
+  metric_revision: 8708b65e0c8d33235d2bff026895235e233c6f35fd03dd21d098b87448ec80b7
+  pcd_sha256: 1102c43e4aafa2ca6fbd1b3c4ab1cb26561f058686681916bc69dc2bc14b4e93
+  position_uncertainty_m: 0.05
+  source: scenario_authored_factory_functional_zones_aligned_to_native_fixed_geometry_not_visual_detection
+regions:
+- id: south_staging
+  label: 南侧巡检集结区
+  display_name: South staging
+  aliases:
+  - 初始集结区
+  - 机器人起点区
+  - S0区域
+  polygon:
+  - - -2.35
+    - -19.7
+  - - 2.35
+    - -19.7
+  - - 2.35
+    - -15.0
+  - - -2.35
+    - -15.0
+  description: 机器人入场后的巡检集结位置；位于厂房内部，不代表建筑出口或已确认安全区。
+  boundary_basis: 外墙及厂内功能分区线
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - south_main_aisle
+  - sorting_packing
+  - loading_level_change
+- id: south_main_aisle
+  label: 南侧主通道
+  display_name: South main aisle
+  aliases:
+  - 南侧物流主通道
+  - 南主通道
+  polygon:
+  - - -2.35
+    - -15.0
+  - - 2.35
+    - -15.0
+  - - 2.35
+    - -2.35
+  - - -2.35
+    - -2.35
+  description: 连接集结区与中央交叉口的南北向厂内通道。
+  boundary_basis: 中央通道地面分界及功能分段线
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - south_staging
+  - central_junction
+  - sorting_packing
+  - equipment_work_zone
+  - dispatch_staging
+  - loading_level_change
+- id: central_junction
+  label: 中央物流交叉口
+  display_name: Central junction
+  aliases:
+  - 中央交叉口
+  - 中央路口
+  - 中心路口
+  polygon:
+  - - -2.35
+    - -2.35
+  - - 2.35
+    - -2.35
+  - - 2.35
+    - 2.35
+  - - -2.35
+    - 2.35
+  description: 南北、东西厂内通道的交汇区域；独立划区以避免两条通道重叠归属。
+  boundary_basis: 四条通道共同边界
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - south_main_aisle
+  - north_main_aisle
+  - west_transfer_aisle
+  - east_transfer_aisle
+- id: north_main_aisle
+  label: 北侧主通道
+  display_name: North main aisle
+  aliases:
+  - 北侧物流主通道
+  - 北主通道
+  polygon:
+  - - -2.35
+    - 2.35
+  - - 2.35
+    - 2.35
+  - - 2.35
+    - 19.7
+  - - -2.35
+    - 19.7
+  description: 连接中央交叉口与北侧生产/仓储分区，包含原有跨通道上方结构。
+  boundary_basis: 通道地面分界及北侧外墙
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - central_junction
+  - warehouse
+  - warehouse_north_service
+  - production_workshop
+  - production_north_service
+- id: west_transfer_aisle
+  label: 西侧转运通道
+  display_name: West transfer aisle
+  aliases:
+  - 西侧物流通道
+  - 西通道
+  polygon:
+  - - -19.7
+    - -2.35
+  - - -2.35
+    - -2.35
+  - - -2.35
+    - 2.35
+  - - -19.7
+    - 2.35
+  description: 连接仓储、收货和分拣分区的横向内部通道。
+  boundary_basis: 通道地面分界及西侧外墙
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - central_junction
+  - warehouse
+  - receiving_inspection
+  - sorting_packing
+- id: east_transfer_aisle
+  label: 东侧转运通道
+  display_name: East transfer aisle
+  aliases:
+  - 东侧物流通道
+  - 东通道
+  polygon:
+  - - 2.35
+    - -2.35
+  - - 19.7
+    - -2.35
+  - - 19.7
+    - 2.35
+  - - 2.35
+    - 2.35
+  description: 连接生产、设备作业和待发货分区的横向内部通道。
+  boundary_basis: 通道地面分界及东侧外墙
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - central_junction
+  - production_workshop
+  - equipment_work_zone
+- id: warehouse
+  label: 成品货架存储区
+  display_name: Finished goods storage
+  aliases:
+  - 成品仓储区
+  - 货架区
+  - 仓储区
+  polygon:
+  - - -19.7
+    - 2.35
+  - - -2.35
+    - 2.35
+  - - -2.35
+    - 16.4
+  - - -19.7
+    - 16.4
+  description: 以三列固定货架为主要参照的商品存储区域；货架间通路仍由度量图确定。
+  boundary_basis: 三列固定货架、仓储管理室南墙及西侧外墙
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - north_main_aisle
+  - west_transfer_aisle
+  - warehouse_north_service
+  - warehouse_office
+- id: warehouse_north_service
+  label: 仓储北侧辅助区
+  display_name: Warehouse service area
+  aliases:
+  - 仓储北侧周转区
+  polygon:
+  - - -19.7
+    - 16.4
+  - - -12.4
+    - 16.4
+  - - -12.4
+    - 19.0
+  - - -7.1
+    - 19.0
+  - - -7.1
+    - 16.4
+  - - -2.35
+    - 16.4
+  - - -2.35
+    - 19.7
+  - - -19.7
+    - 19.7
+  description: 管理室周边的仓储辅助空间；凹多边形避开管理室内部，墙后窄隙不保证机器人可通行。
+  boundary_basis: 仓储管理室三侧墙体与厂房北侧外墙
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - north_main_aisle
+  - warehouse
+  - warehouse_office
+- id: warehouse_office
+  label: 仓储管理室
+  display_name: Warehouse office
+  aliases:
+  - 西北房间
+  - D2房间
+  - 仓管室
+  polygon:
+  - - -12.4
+    - 16.4
+  - - -7.1
+    - 16.4
+  - - -7.1
+    - 19.0
+  - - -12.4
+    - 19.0
+  description: 将西北封闭房间设定为仓储管理用房；未声明已识别办公设备。
+  boundary_basis: 原 ROOM_2 四面墙体中心线
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - warehouse
+  - warehouse_north_service
+- id: production_workshop
+  label: 生产加工作业区
+  display_name: Production workshop
+  aliases:
+  - 生产区
+  - 加工区
+  - 原遮挡区
+  polygon:
+  - - 2.35
+    - 2.35
+  - - 19.7
+    - 2.35
+  - - 19.7
+    - 14.0
+  - - 2.35
+    - 14.0
+  description: 现有隔断围合的生产工位及内部作业走道，不再以测试用途称为迷宫或遮挡区。
+  boundary_basis: 固定隔断布局、生产值班室南墙及东侧外墙
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - north_main_aisle
+  - east_transfer_aisle
+  - production_north_service
+  - production_duty_room
+- id: production_north_service
+  label: 生产北侧辅助区
+  display_name: Production service area
+  aliases:
+  - 生产辅助区
+  - 北侧检修区
+  polygon:
+  - - 2.35
+    - 14.0
+  - - 14.1
+    - 14.0
+  - - 14.1
+    - 18.5
+  - - 18.7
+    - 18.5
+  - - 18.7
+    - 14.0
+  - - 19.7
+    - 14.0
+  - - 19.7
+    - 19.7
+  - - 2.35
+    - 19.7
+  description: 值班室周边辅助和检修空间；凹边界避开房间内部，不把全部窄隙视为可通行路线。
+  boundary_basis: 原 ROOM_1 墙体、北侧外墙及生产功能分段线
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - north_main_aisle
+  - production_workshop
+  - production_duty_room
+- id: production_duty_room
+  label: 生产值班室
+  display_name: Production duty room
+  aliases:
+  - 东北房间
+  - D1房间
+  - 值班室
+  polygon:
+  - - 14.1
+    - 14.0
+  - - 18.7
+    - 14.0
+  - - 18.7
+    - 18.5
+  - - 14.1
+    - 18.5
+  description: 将东北封闭房间设定为生产值班用房，不作消防控制室或防火避难室认证。
+  boundary_basis: 原 ROOM_1 四面墙体中心线
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - production_workshop
+  - production_north_service
+- id: receiving_inspection
+  label: 收货验收通道区
+  display_name: Receiving inspection
+  aliases:
+  - 收货区
+  - 验收区
+  - 西侧验收通道
+  polygon:
+  - - -19.7
+    - -19.7
+  - - -14.7
+    - -19.7
+  - - -14.7
+    - -2.35
+  - - -19.7
+    - -2.35
+  description: 将西南最西侧带固定门架的区域设定为收货验收通道，门架间净空由拓扑校验。
+  boundary_basis: 最西侧隔断中心线与西南外墙
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - west_transfer_aisle
+  - sorting_packing
+- id: sorting_packing
+  label: 分拣包装作业区
+  display_name: Sorting and packing
+  aliases:
+  - 分拣区
+  - 包装区
+  - 原窄通道区
+  polygon:
+  - - -14.7
+    - -19.7
+  - - -2.35
+    - -19.7
+  - - -2.35
+    - -2.35
+  - - -14.7
+    - -2.35
+  description: 利用多列固定隔断划分分拣、包装工位；散落商品是灾后动态占据，不改变分区边界。
+  boundary_basis: 西南固定隔断布局及中央通道分界
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - south_staging
+  - south_main_aisle
+  - west_transfer_aisle
+  - receiving_inspection
+- id: equipment_work_zone
+  label: 设备立柱作业区
+  display_name: Equipment work area
+  aliases:
+  - 设备区
+  - 立柱区
+  - 设备作业区
+  polygon:
+  - - 2.35
+    - -10.5
+  - - 19.7
+    - -10.5
+  - - 19.7
+    - -2.35
+  - - 2.35
+    - -2.35
+  description: 以固定立柱和设备基础为参照的作业分区，未赋予未知设备具体型号或物料属性。
+  boundary_basis: 固定立柱范围与厂内功能分区线
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - south_main_aisle
+  - east_transfer_aisle
+  - dispatch_staging
+- id: dispatch_staging
+  label: 成品待发区
+  display_name: Dispatch staging
+  aliases:
+  - 待发货区
+  - 成品待运区
+  - 待发区
+  polygon:
+  - - 2.35
+    - -14.2
+  - - 19.7
+    - -14.2
+  - - 19.7
+    - -10.5
+  - - 2.35
+    - -10.5
+  description: 保留四组原有大件固定货物的待发货作业区域；托盘、散落商品及小件货物不写入先验，实际占据需在线感知。
+  boundary_basis: 原固定货物位置及装卸区北侧功能线
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - south_main_aisle
+  - equipment_work_zone
+  - loading_level_change
+  - container_turnover
+- id: loading_level_change
+  label: 装卸高差作业区
+  display_name: Loading level-change area
+  aliases:
+  - 装卸区
+  - 坡道区
+  - 台阶区
+  polygon:
+  - - 2.35
+    - -19.7
+  - - 8.6
+    - -19.7
+  - - 8.6
+    - -14.2
+  - - 2.35
+    - -14.2
+  description: 包含坡道、抬升平台和台阶的装卸作业分区；区域名称不表示该地形可被机器人直接驶过。
+  boundary_basis: 坡道/平台/台阶的固定范围及南侧外墙
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - south_staging
+  - south_main_aisle
+  - dispatch_staging
+  - container_turnover
+- id: container_turnover
+  label: 包装容器周转区
+  display_name: Container turnover
+  aliases:
+  - 容器周转区
+  - 周转暂存区
+  - 南侧暂存区
+  polygon:
+  - - 8.6
+    - -19.7
+  - - 19.7
+    - -19.7
+  - - 19.7
+    - -14.2
+  - - 8.6
+    - -14.2
+  description: 厂房南侧包装容器周转功能区；桶、散落包装及临时货物不写入先验，实际占据在线更新，容器内容物未知。
+  boundary_basis: 南、东侧外墙及装卸功能分界；不以临时容器位置预置占据
+  risk: 0.0
+  traversability: normal
+  adjacent_to:
+  - dispatch_staging
+  - loading_level_change
+portals:
+- id: door_d1
+  label: 生产值班室门口
+  aliases:
+  - D1门口
+  - 东北房门
+  - 值班室入口
+  position:
+  - 16.25
+  - 14.0
+  polygon:
+  - - 15.25
+    - 13.0
+  - - 17.25
+    - 13.0
+  - - 17.25
+    - 15.0
+  - - 15.25
+    - 15.0
+  gate_polygon:
+  - - 15.55
+    - 13.84
+  - - 16.95
+    - 13.84
+  - - 16.95
+    - 14.16
+  - - 15.55
+    - 14.16
+  risk: 0.0
+  traversability: normal
+  display_name: Duty room doorway
+entities: []
+notes:
+- Static functional regions describe intended factory use, not current fire safety
+  or confirmed occupancy.
+- Shared boundaries may follow walls or authored functional lines. adjacent_to is
+  geometric neighborhood, not proof of traversable connection.
+- No region is designated a certified fire exit, refuge, or hazardous-material store.
+- Fire locations, moving people and scattered goods remain online observations, not
+  baked static entities.
+- Risk zero means no preloaded semantic hazard score, not proof the burning factory
+  is safe.
+- Structural prior v3 excludes all randomly scattered boxes, drums, pallets, dropped
+  boards, leaning panels and small cargo. Static=true in Gazebo does not imply prior
+  membership.
+- Only the original large fixed Freight_0..3 with footprint at least 1 m2 are retained
+  as cargo; fixed racks, walls, doorways, columns and floor structures remain.
+- Doorway reachability is recomputed from the structural prior and the unchanged robot
+  envelope. Online obstacles may block an otherwise prior-reachable route.
+scenario:
+  title: 失火厂房内部
+  basis: 用户指定的事故情景；功能用途为情景赋义，几何边界参照固定设施。
+  dynamic_goods_label: 散落商品
+  dynamic_goods_description: 火灾期间散落的纸箱包装商品，位置和可通行性由在线感知更新。
+  dynamic_people_label: 厂内人员
+  prior_fire_locations_included: false
+nontraversable_openings:
+- id: door_d2
+  label: 仓储管理室门口
+  position:
+  - -9.2
+  - 16.4
+  nominal_width_m: 1.2
+  reason: 当前机器人半径与标注/栅格裕量下门口净空不足；不注册为可通行拓扑入口。
+prior_geometry_policy:
+  version: structural_prior_v3
+  retained: walls, doorways, fixed building/floor structures, racks and original large
+    fixed freight
+  excluded: all incident clutter, small cargo, drums, pallets, loose boards, leaning
+    panels, people and fire
+  fixed_freight_min_footprint_m2: 1.0
+  retained_roles:
+    wall: 24
+    fixed_rack: 3
+    doorway: 15
+    fixed_building_structure: 14
+    fixed_large_cargo: 4
+    fixed_floor_structure: 6

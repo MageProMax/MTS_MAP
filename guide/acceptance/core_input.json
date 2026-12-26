@@ -1,0 +1,13 @@
+{
+  "model": {"variables": "D", "distances": {"0": [null, 3.1556], "1": [12.9376, 3.1556]}},
+  "facts": {"D": [0, 0, 120]},
+  "now_s": 0,
+  "due_s": 240,
+  "speed_mps": 0.4,
+  "load_s": 6,
+  "sign_s": 4,
+  "budget": 3,
+  "costs_s": {"D": 1},
+  "permit_b_until_s": 100,
+  "ready_b_until_s": 90
+}

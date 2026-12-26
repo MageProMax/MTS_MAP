@@ -1,0 +1,23 @@
+# Formal client decision goals in the map_fire world coordinate frame.
+nav_plan_node:
+  ros__parameters:
+    health_threshold: 0.25
+    waypoints:
+      recovery: [-0.8, -17.4, 0.0]
+      occupy: [0.0, 1.0, 0.0]
+      attack: [0.0, 8.8, 0.0]
+      defend: [-12.5, -4.1, 0.0]
+
+# The desktop client defaults to an editable ordered route. The decision node
+# remains available, but its goals are ignored after applying this list mode.
+nav_to_pose_client:
+  ros__parameters:
+    goal.frame_id: map
+    patrol:
+      loop: false
+      wait_seconds: 0.0
+      point_names: [p1, p2, p3]
+      points:
+        p1: [0.0, 1.0, 0.0]
+        p2: [0.0, 8.8, 0.0]
+        p3: [-12.5, -4.1, 0.0]

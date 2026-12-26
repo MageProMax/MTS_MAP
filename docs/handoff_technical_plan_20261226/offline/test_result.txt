@@ -1,0 +1,17 @@
+test_all_public_models_against_exhaustive_completion (__main__.PolicyTests) ... ok
+test_bad_orders_and_bad_table (__main__.PolicyTests) ... ok
+test_expiring_irrelevant_facts_do_not_cancel_valid_evidence (__main__.PolicyTests) ... ok
+test_fresh_now_but_expires_before_use (__main__.PolicyTests) ... ok
+test_missing_permission_or_confirmation (__main__.PolicyTests) ... ok
+test_model_binding_and_conflicting_facts (__main__.PolicyTests) ... ok
+test_needs_evidence_and_no_automatic_b (__main__.PolicyTests) ... ok
+test_no_late_fallback (__main__.PolicyTests) ... ok
+test_optimal_first_query_changes (__main__.PolicyTests) ... ok
+test_policy_values_match_execution_in_all_eight_worlds (__main__.PolicyTests) ... ok
+test_receipt_requires_all_events_in_order (__main__.PolicyTests) ... ok
+test_time_boundaries (__main__.PolicyTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.036s
+
+OK

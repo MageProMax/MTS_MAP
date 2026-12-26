@@ -1,0 +1,15 @@
+{
+  "schema": "handoff.v1",
+  "order_id": "M-017",
+  "revision": 3,
+  "item_id": "TOOLBOX-07",
+  "quantity": 1,
+  "pickup": "P",
+  "primary": "A",
+  "fallback": "B",
+  "fallback_if": "PRIMARY_DISCONNECTED",
+  "load_profile_ref": "box_wide_v1",
+  "deny_regions": ["work_bay_04"],
+  "deadline": {"clock": "scenario", "due_s": 240},
+  "requires_receipt": true
+}

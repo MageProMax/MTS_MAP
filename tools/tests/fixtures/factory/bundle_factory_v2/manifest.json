@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "map_id": "map_fire_factory_v2",
+  "map_version": {
+    "map_uuid": "42a9f3d95b84510788c8529f42f8b0e231a9ef75fb0d1747d8910f2fc3df1417",
+    "metric_revision": "c60d447db53629e9077c6bf37b7395ba03be79dfbbc7904674f0aed20d71b35a",
+    "semantic_revision": "3fa6119b755b02eff705bcc3d50e438dd7212cd236124eea9a40d50a13e47ef8",
+    "topology_revision": "ac617ca74aebf548b591faff3c30b927deba0329823c836a2d60095a5340d8ea",
+    "revision": "45dd1aa55121f61adbaaeee4796b599fdad71cbdd0c59eacf98c0d2500a6a094"
+  },
+  "closed_portals": [],
+  "sources": {
+    "map_yaml": "src/rm_bnrobot_nav/maps/map_fire/map.yaml",
+    "map_yaml_sha256": "9d6eff7df7724dffe922d5916112467de8ea1fc6da0822dc18daf50068513244",
+    "image": "src/rm_bnrobot_nav/maps/map_fire/map.pgm",
+    "image_sha256": "6f70f028246ac8e8b0cb80ff2f3b264b9293f17fb11c1f438b7e3411ea1b1d4f",
+    "pcd": "src/rm_bnrobot_nav/maps/map_fire/map.pcd",
+    "pcd_sha256": "2966d73d953f5c6e4f723ad51d1158ad8541a3901aeba5880e56343fd76cafe2",
+    "annotations": "src/rm_bnrobot_nav/maps/map_fire/mts/annotations_factory_v2.yaml",
+    "annotations_sha256": "61c0a5973aadcb6d446a2094ddd996151c292c09c00d3a4a28f6be56d838c276"
+  },
+  "metric": {
+    "width": 800,
+    "height": 800,
+    "resolution": 0.05,
+    "origin": [
+      -20.0,
+      -20.0,
+      0.0
+    ],
+    "frame_id": "map"
+  },
+  "robot_radius_m": 0.45,
+  "node_spacing_m": 1.5,
+  "annotation_uncertainty_m": 0.05,
+  "files": {
+    "metric.npz": "d43381e003308005353a71bb9b24b46f268333002a8d8da6318ca19c6a81361b",
+    "semantic.json": "3b1eff80e3069195ca90634197f23907cfc02008a42578a07516f409cd901053",
+    "graph.json": "5d78eb8ed6144dde9be61c379420455d5b6676b463e2a2f9bdfbe42869b3ca94"
+  },
+  "limitations": [
+    "PCD hash binding identifies an authored pair; it is not an independent registration-accuracy measurement",
+    "Traversability is based on a 2D circular footprint and known-free cells",
+    "Topology supports annotated gates; automatic nodes do not prove a visual door classification"
+  ]
+}

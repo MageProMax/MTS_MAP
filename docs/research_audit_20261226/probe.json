@@ -1,0 +1,212 @@
+{
+  "scope": "Static factory v3 only. No live observations or motion. Synthetic proposals and frames.",
+  "revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "start": [
+    -0.8,
+    -17.4
+  ],
+  "nodes": 505,
+  "edges": 919,
+  "components": 7,
+  "regions": {
+    "south_staging": {
+      "label": "南侧巡检集结区",
+      "samples": 180,
+      "positions": 23,
+      "reachable_positions": 23
+    },
+    "south_main_aisle": {
+      "label": "南侧主通道",
+      "samples": 500,
+      "positions": 79,
+      "reachable_positions": 79
+    },
+    "central_junction": {
+      "label": "中央物流交叉口",
+      "samples": 200,
+      "positions": 26,
+      "reachable_positions": 26
+    },
+    "north_main_aisle": {
+      "label": "北侧主通道",
+      "samples": 680,
+      "positions": 98,
+      "reachable_positions": 98
+    },
+    "west_transfer_aisle": {
+      "label": "西侧转运通道",
+      "samples": 680,
+      "positions": 102,
+      "reachable_positions": 102
+    },
+    "east_transfer_aisle": {
+      "label": "东侧转运通道",
+      "samples": 680,
+      "positions": 102,
+      "reachable_positions": 102
+    },
+    "warehouse": {
+      "label": "成品货架存储区",
+      "samples": 1472,
+      "positions": 214,
+      "reachable_positions": 214
+    },
+    "warehouse_north_service": {
+      "label": "仓储北侧辅助区",
+      "samples": 298,
+      "positions": 45,
+      "reachable_positions": 45
+    },
+    "warehouse_office": {
+      "label": "仓储管理室",
+      "samples": 110,
+      "positions": 7,
+      "reachable_positions": 0
+    },
+    "production_workshop": {
+      "label": "生产加工作业区",
+      "samples": 1540,
+      "positions": 213,
+      "reachable_positions": 182
+    },
+    "production_north_service": {
+      "label": "生产北侧辅助区",
+      "samples": 548,
+      "positions": 60,
+      "reachable_positions": 59
+    },
+    "production_duty_room": {
+      "label": "生产值班室",
+      "samples": 162,
+      "positions": 14,
+      "reachable_positions": 0
+    },
+    "receiving_inspection": {
+      "label": "收货验收通道区",
+      "samples": 640,
+      "positions": 79,
+      "reachable_positions": 79
+    },
+    "sorting_packing": {
+      "label": "分拣包装作业区",
+      "samples": 1620,
+      "positions": 264,
+      "reachable_positions": 264
+    },
+    "equipment_work_zone": {
+      "label": "设备立柱作业区",
+      "samples": 1038,
+      "positions": 165,
+      "reachable_positions": 165
+    },
+    "dispatch_staging": {
+      "label": "成品待发区",
+      "samples": 504,
+      "positions": 65,
+      "reachable_positions": 65
+    },
+    "loading_level_change": {
+      "label": "装卸高差作业区",
+      "samples": 138,
+      "positions": 12,
+      "reachable_positions": 12
+    },
+    "container_turnover": {
+      "label": "包装容器周转区",
+      "samples": 484,
+      "positions": 72,
+      "reachable_positions": 72
+    }
+  },
+  "catalog_size": 19,
+  "prompt_evidence_fields": [
+    "aliases",
+    "evidence_id",
+    "label",
+    "observed_at",
+    "region_id",
+    "risk",
+    "source",
+    "target_kind",
+    "traversability",
+    "valid_until"
+  ],
+  "reference_instruction": "先巡检中央物流交叉口，再巡检西侧转运通道",
+  "proposals": {
+    "as_requested": {
+      "ids": [
+        "central_junction",
+        "west_transfer_aisle"
+      ],
+      "validate_plan": "accepted",
+      "executor_region_list": "accepted"
+    },
+    "reversed": {
+      "ids": [
+        "west_transfer_aisle",
+        "central_junction"
+      ],
+      "validate_plan": "accepted",
+      "executor_region_list": "accepted"
+    },
+    "omitted": {
+      "ids": [
+        "central_junction"
+      ],
+      "validate_plan": "accepted",
+      "executor_region_list": "accepted"
+    },
+    "repeated": {
+      "ids": [
+        "central_junction",
+        "central_junction"
+      ],
+      "validate_plan": "accepted",
+      "executor_region_list": "请选择 1–18 个不重复的厂房区域"
+    },
+    "different_task_office": {
+      "ids": [
+        "warehouse_office"
+      ],
+      "validate_plan": "accepted",
+      "executor_region_list": "accepted"
+    },
+    "different_task_door_d1": {
+      "ids": [
+        "door_d1"
+      ],
+      "validate_plan": "accepted",
+      "executor_region_list": "巡检区域不属于当前厂房地图"
+    }
+  },
+  "path_segment": [
+    [
+      0.0,
+      -9.0
+    ],
+    [
+      0.0,
+      -8.0
+    ]
+  ],
+  "path_tests": {
+    "route": {
+      "default": "accepted",
+      "with_forbidden_regions": "start lacks known-free robot clearance"
+    },
+    "validate_path": {
+      "default": "accepted",
+      "with_forbidden_regions": "accepted"
+    }
+  },
+  "same_pose_synthetic_frame_stamps": [
+    10.0,
+    10.0,
+    10.2
+  ],
+  "cumulative_covered": [
+    0,
+    0,
+    25
+  ]
+}

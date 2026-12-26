@@ -1,0 +1,3 @@
+#!/usr/bin/python3
+from rm_mts_map.navigation_gateway import main
+main()

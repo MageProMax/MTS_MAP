@@ -1,0 +1,447 @@
+{
+  "scope": "Post hoc three-fact case only. 1 means the specified drum is absent. All other clutter fixed. Occupancy, not a measured prediction. One fact per perfect query. Uniform prior over 8 static worlds. Query costs are illustrative units, not travel time, metres, frames or cameras.",
+  "source_sha256": "13df10d4c5923f5ad10b2c5983f50b0d70d36acf9eabcfb5613175d87941f04c",
+  "map_revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "points": {
+    "P": [
+      11.625,
+      -13.075
+    ],
+    "A": [
+      -0.8,
+      -17.4
+    ]
+  },
+  "fact_to_obstacle_index": {
+    "X": 43,
+    "Y": 44,
+    "Z": 216
+  },
+  "xy": {
+    "X": [
+      11.2,
+      -16.4
+    ],
+    "Y": [
+      12.5,
+      -15.6
+    ],
+    "Z": [
+      15.98267442109902,
+      -1.6104989567082755
+    ]
+  },
+  "uncertainty_m": 0.05,
+  "min_distance_Z_to_example_path_vertices_m": {
+    "0.45": 12.265,
+    "0.6": 1.067,
+    "0.65": 1.016
+  },
+  "worlds": [
+    {
+      "absent_flags_XYZ": "000",
+      "eight_neighbor_metres_by_radius": {
+        "0.45": 17.5296,
+        "0.6": null,
+        "0.65": null
+      }
+    },
+    {
+      "absent_flags_XYZ": "001",
+      "eight_neighbor_metres_by_radius": {
+        "0.45": 17.5296,
+        "0.6": null,
+        "0.65": null
+      }
+    },
+    {
+      "absent_flags_XYZ": "010",
+      "eight_neighbor_metres_by_radius": {
+        "0.45": 17.5296,
+        "0.6": 57.1943,
+        "0.65": null
+      }
+    },
+    {
+      "absent_flags_XYZ": "011",
+      "eight_neighbor_metres_by_radius": {
+        "0.45": 17.5296,
+        "0.6": 57.0479,
+        "0.65": 57.4307
+      }
+    },
+    {
+      "absent_flags_XYZ": "100",
+      "eight_neighbor_metres_by_radius": {
+        "0.45": 17.0368,
+        "0.6": 58.3579,
+        "0.65": null
+      }
+    },
+    {
+      "absent_flags_XYZ": "101",
+      "eight_neighbor_metres_by_radius": {
+        "0.45": 17.0368,
+        "0.6": 58.2115,
+        "0.65": 58.6772
+      }
+    },
+    {
+      "absent_flags_XYZ": "110",
+      "eight_neighbor_metres_by_radius": {
+        "0.45": 17.0368,
+        "0.6": 57.1943,
+        "0.65": null
+      }
+    },
+    {
+      "absent_flags_XYZ": "111",
+      "eight_neighbor_metres_by_radius": {
+        "0.45": 17.0368,
+        "0.6": 57.0479,
+        "0.65": 57.4307
+      }
+    }
+  ],
+  "exact_query_cost": {
+    "0.45": [
+      {
+        "cost_per_query": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "optimal_first_choices": [],
+        "optimal_expected_cost": 0.0,
+        "query_all_cost": 3
+      },
+      {
+        "cost_per_query": {
+          "X": 1,
+          "Y": 1,
+          "Z": 5
+        },
+        "optimal_first_choices": [],
+        "optimal_expected_cost": 0.0,
+        "query_all_cost": 7
+      }
+    ],
+    "0.6": [
+      {
+        "cost_per_query": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "optimal_first_choices": [
+          "X",
+          "Y"
+        ],
+        "optimal_expected_cost": 1.5,
+        "query_all_cost": 3
+      },
+      {
+        "cost_per_query": {
+          "X": 1,
+          "Y": 1,
+          "Z": 5
+        },
+        "optimal_first_choices": [
+          "X",
+          "Y"
+        ],
+        "optimal_expected_cost": 1.5,
+        "query_all_cost": 7
+      }
+    ],
+    "0.65": [
+      {
+        "cost_per_query": {
+          "X": 1,
+          "Y": 1,
+          "Z": 1
+        },
+        "optimal_first_choices": [
+          "Z"
+        ],
+        "optimal_expected_cost": 1.75,
+        "query_all_cost": 3
+      },
+      {
+        "cost_per_query": {
+          "X": 1,
+          "Y": 1,
+          "Z": 5
+        },
+        "optimal_first_choices": [
+          "X",
+          "Y"
+        ],
+        "optimal_expected_cost": 5.25,
+        "query_all_cost": 7
+      }
+    ]
+  },
+  "radius_sensitivity_by_world_order": {
+    "0.45": [
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.46": [
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.47": [
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.48": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.49": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.5": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.51": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.52": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.53": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.54": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.55": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.56": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.57": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.58": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.59": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.6": [
+      "disconnected",
+      "disconnected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected",
+      "connected"
+    ],
+    "0.61": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected"
+    ],
+    "0.62": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected"
+    ],
+    "0.63": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected"
+    ],
+    "0.64": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected"
+    ],
+    "0.65": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected"
+    ],
+    "0.66": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected"
+    ],
+    "0.67": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected",
+      "disconnected",
+      "connected"
+    ],
+    "0.68": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected"
+    ],
+    "0.69": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected"
+    ],
+    "0.7": [
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected",
+      "disconnected"
+    ]
+  }
+}

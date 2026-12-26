@@ -1,0 +1,302 @@
+{
+  "scope": "One offline 2D projection. Areas of centre cells, not probabilities, trials, travel or perception. Keep endpoints fixed. Only the presence of enumerated drums changes.",
+  "source_sha256": "13df10d4c5923f5ad10b2c5983f50b0d70d36acf9eabcfb5613175d87941f04c",
+  "map_revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "A_S0": [
+    -0.8,
+    -17.4
+  ],
+  "empty_radius_m": 0.45,
+  "loaded_radius_m": 0.65,
+  "uncertainty_m": 0.05,
+  "resolution_m": 0.05,
+  "by_radius": [
+    {
+      "radius_m": 0.45,
+      "target_clear": true,
+      "eligible_cells": 230320,
+      "disconnected": 0
+    },
+    {
+      "radius_m": 0.5,
+      "target_clear": true,
+      "eligible_cells": 214564,
+      "disconnected": 7260
+    },
+    {
+      "radius_m": 0.55,
+      "target_clear": true,
+      "eligible_cells": 199531,
+      "disconnected": 8565
+    },
+    {
+      "radius_m": 0.6,
+      "target_clear": true,
+      "eligible_cells": 182407,
+      "disconnected": 7971
+    },
+    {
+      "radius_m": 0.65,
+      "target_clear": true,
+      "eligible_cells": 167853,
+      "disconnected": 41588
+    }
+  ],
+  "empty_reachable": {
+    "cells": 230320,
+    "square_m": 575.8
+  },
+  "empty_reachable_and_loaded_endpoint_clear": {
+    "cells": 167853,
+    "square_m": 419.6325
+  },
+  "disconnected_after_loading": {
+    "cells": 41588,
+    "square_m": 103.97
+  },
+  "recoverable_removing_one": {
+    "cells": 21626,
+    "square_m": 54.065
+  },
+  "drums_total": 75,
+  "single_drums_restoring_cells": {
+    "119": 220,
+    "185": 517,
+    "208": 4454,
+    "216": 13711,
+    "219": 1,
+    "231": 220,
+    "252": 512,
+    "271": 871,
+    "280": 1,
+    "288": 220,
+    "308": 5,
+    "310": 1,
+    "312": 1851
+  },
+  "pairs_total": 2775,
+  "pairs_with_joint_only_effect": 6,
+  "recoverable_by_pair_but_not_either_member": {
+    "cells": 751,
+    "square_m": 1.8775
+  },
+  "recoverable_by_pair_but_no_single_drum": {
+    "cells": 751,
+    "square_m": 1.8775
+  },
+  "top_pairs": [
+    {
+      "indices": [
+        43,
+        216
+      ],
+      "extra_cells": 505,
+      "no_single_removal_suffices": 505
+    },
+    {
+      "indices": [
+        44,
+        216
+      ],
+      "extra_cells": 505,
+      "no_single_removal_suffices": 505
+    },
+    {
+      "indices": [
+        114,
+        216
+      ],
+      "extra_cells": 238,
+      "no_single_removal_suffices": 238
+    },
+    {
+      "indices": [
+        157,
+        216
+      ],
+      "extra_cells": 238,
+      "no_single_removal_suffices": 238
+    },
+    {
+      "indices": [
+        175,
+        216
+      ],
+      "extra_cells": 5,
+      "no_single_removal_suffices": 5
+    },
+    {
+      "indices": [
+        42,
+        216
+      ],
+      "extra_cells": 3,
+      "no_single_removal_suffices": 3
+    }
+  ],
+  "selected_witness": {
+    "P": [
+      11.625,
+      -13.075
+    ],
+    "A": [
+      -0.8,
+      -17.4
+    ],
+    "objects": {
+      "43": {
+        "name": "Drum",
+        "kind": "cylinder",
+        "loc": [
+          11.2,
+          -16.4,
+          0.48
+        ],
+        "radius": 0.38,
+        "height": 0.96,
+        "material": "amber",
+        "yaw": 0
+      },
+      "216": {
+        "name": "Loose_drum",
+        "kind": "cylinder",
+        "loc": [
+          15.98267442109902,
+          -1.6104989567082755,
+          0.41580793104297364
+        ],
+        "radius": 0.3507314773490864,
+        "height": 0.8316158620859473,
+        "material": "blue",
+        "yaw": 0
+      }
+    },
+    "cases": [
+      {
+        "removed": [],
+        "radius_m": 0.45,
+        "neighbors": 4,
+        "metres": 20.4
+      },
+      {
+        "removed": [],
+        "radius_m": 0.65,
+        "neighbors": 4,
+        "metres": null
+      },
+      {
+        "removed": [],
+        "radius_m": 0.45,
+        "neighbors": 8,
+        "metres": 17.5296
+      },
+      {
+        "removed": [],
+        "radius_m": 0.65,
+        "neighbors": 8,
+        "metres": null
+      },
+      {
+        "removed": [
+          43
+        ],
+        "radius_m": 0.45,
+        "neighbors": 4,
+        "metres": 20.2
+      },
+      {
+        "removed": [
+          43
+        ],
+        "radius_m": 0.65,
+        "neighbors": 4,
+        "metres": null
+      },
+      {
+        "removed": [
+          43
+        ],
+        "radius_m": 0.45,
+        "neighbors": 8,
+        "metres": 17.0368
+      },
+      {
+        "removed": [
+          43
+        ],
+        "radius_m": 0.65,
+        "neighbors": 8,
+        "metres": null
+      },
+      {
+        "removed": [
+          216
+        ],
+        "radius_m": 0.45,
+        "neighbors": 4,
+        "metres": 20.4
+      },
+      {
+        "removed": [
+          216
+        ],
+        "radius_m": 0.65,
+        "neighbors": 4,
+        "metres": null
+      },
+      {
+        "removed": [
+          216
+        ],
+        "radius_m": 0.45,
+        "neighbors": 8,
+        "metres": 17.5296
+      },
+      {
+        "removed": [
+          216
+        ],
+        "radius_m": 0.65,
+        "neighbors": 8,
+        "metres": null
+      },
+      {
+        "removed": [
+          43,
+          216
+        ],
+        "radius_m": 0.45,
+        "neighbors": 4,
+        "metres": 20.2
+      },
+      {
+        "removed": [
+          43,
+          216
+        ],
+        "radius_m": 0.65,
+        "neighbors": 4,
+        "metres": 69.9
+      },
+      {
+        "removed": [
+          43,
+          216
+        ],
+        "radius_m": 0.45,
+        "neighbors": 8,
+        "metres": 17.0368
+      },
+      {
+        "removed": [
+          43,
+          216
+        ],
+        "radius_m": 0.65,
+        "neighbors": 8,
+        "metres": 58.6772
+      }
+    ]
+  },
+  "specific_transfer": null
+}

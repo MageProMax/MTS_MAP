@@ -1,0 +1,83 @@
+{
+  "world": "navigation_lab_dynamic",
+  "doors": [
+    {
+      "id": "D1",
+      "model": "door_D1",
+      "hinge": [
+        15.55,
+        14.0,
+        0
+      ],
+      "width": 1.4,
+      "height": 2.25,
+      "thickness": 0.1,
+      "open_angle": 1.5707963267948966,
+      "default_open": true
+    },
+    {
+      "id": "D2",
+      "model": "door_D2",
+      "hinge": [
+        -9.8,
+        16.4,
+        0
+      ],
+      "width": 1.2,
+      "height": 2.25,
+      "thickness": 0.1,
+      "open_angle": 1.5707963267948966,
+      "default_open": true
+    }
+  ],
+  "people": [
+    {
+      "id": "P1",
+      "model": "person_P1",
+      "path": [
+        [
+          -5,
+          -0.55
+        ],
+        [
+          5,
+          -0.55
+        ]
+      ],
+      "speed_mps": 0.65,
+      "phase_s": 0
+    },
+    {
+      "id": "P2",
+      "model": "person_P2",
+      "path": [
+        [
+          -13.15,
+          5
+        ],
+        [
+          -13.15,
+          14.4
+        ]
+      ],
+      "speed_mps": 0.55,
+      "phase_s": 3
+    },
+    {
+      "id": "P3",
+      "model": "person_P3",
+      "path": [
+        [
+          0.8,
+          -15
+        ],
+        [
+          0.8,
+          -7
+        ]
+      ],
+      "speed_mps": 0.6,
+      "phase_s": 1
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="bnbot" xmlns:xacro="http://ros.org/wiki/xacro" ns="bnbot">
+
+  <!-- 1. 提取可配置参数（后续修改直接改这里，无需动结构） -->
+  <xacro:property name="M_PI" value="3.1415926" />  <!-- 通用常量 -->
+  
+  <!-- 底座参数 -->
+  <xacro:property name="base_length" value="0.633" />  <!-- 长(x) -->
+  <xacro:property name="base_width" value="0.526" />   <!-- 宽(y) -->
+  <xacro:property name="base_height" value="0.42" />   <!-- 高(z) -->
+  <xacro:property name="base_mass" value="5.0" />      <!-- 质量(kg) -->
+  <xacro:property name="base_center_z" value="${base_height/2}" />  <!-- 底座中心z坐标（自动计算，避免硬编码） -->
+  
+  <!--
+    实机雷达安装参数。base_link 位于地面零点，并遵循 ROS 的 x 向前、
+    y 向左、z 向上。SolidWorks 导出的 -Z 前向、+Y 向上已转换到 ROS：
+    雷达 FOV 原点向前 221.57 mm、离地 330.18 mm，并向前下方俯 45 度。
+  -->
+  <xacro:property name="lidar_install_x" value="0.22157" />
+  <xacro:property name="lidar_install_y" value="0.0" />
+  <xacro:property name="lidar_install_z" value="0.33018" />
+  <xacro:property name="lidar_install_roll" value="0.0" />
+  <xacro:property name="lidar_install_pitch" value="0.7854" />
+  <xacro:property name="lidar_install_yaw" value="0.0" />
+  <xacro:property name="lidar_topic" value="/livox/lidar" />  <!-- 雷达发布话题（与之前配置一致） -->
+  
+  <!-- 3. 核心底座（使用参数化配置） -->
+  <link name="base_link">
+    <visual>
+      <!-- 用参数替代硬编码，中心z坐标自动计算 -->
+      <origin xyz="0 0 ${base_center_z}" rpy="0 0 0" />
+      <geometry>
+        <box size="${base_length} ${base_width} ${base_height}" />  <!-- 参数化尺寸 -->
+      </geometry>
+      <material name="blue">
+        <color rgba="0.1 0.1 1.0 0.5" />
+      </material>
+    </visual>
+    
+    <!-- 碰撞体与视觉体一致（参数化） -->
+    <collision>
+      <origin xyz="0 0 ${base_center_z}" rpy="0 0 0" />
+      <geometry>
+        <box size="${base_length} ${base_width} ${base_height}" />
+      </geometry>
+    </collision>
+    
+    <!-- 惯性参数（参数化质量） -->
+    <inertial>
+      <mass value="${base_mass}" />  <!-- 用参数替代硬编码 -->
+      <inertia ixx="0.01" ixy="0.0" ixz="0.0"
+               iyy="0.01" iyz="0.0" izz="0.02" /> <!-- 简化惯性矩阵，可根据实际优化 -->
+    </inertial>
+  </link>
+  
+  <!-- 4. 集成 Livox Mid-360；实机 TF 根节点直接使用 base_link。 -->
+  <!-- 包含Mid360的xacro文件（确保ros2_livox_simulation功能包已编译安装） -->
+  <xacro:include filename="$(find ros2_livox_simulation)/urdf/mid360.xacro" />
+  
+  <!-- 调用Mid360宏：使用参数化安装位置和话题 -->
+  <xacro:mid360 name="mid360" parent="base_link" topic="${lidar_topic}" >
+    <origin xyz="${lidar_install_x} ${lidar_install_y} ${lidar_install_z}"
+            rpy="${lidar_install_roll} ${lidar_install_pitch} ${lidar_install_yaw}"/>
+  </xacro:mid360>
+
+  <!-- livox_ros_driver2 的原始点云和 IMU 消息使用该兼容 frame id。 -->
+  <link name="livox_frame" />
+  <joint name="mid360_to_livox_frame" type="fixed">
+    <parent link="mid360" />
+    <child link="livox_frame" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+
+  <!--
+    Mid-360 内置 IMU 原点。这里由 T_base_lidar 和 FAST-LIO 官方
+    T_imu_lidar (R=I, t=[-0.011,-0.02329,0.04412]) 组合得到。
+    p_base = R_base_imu * p_imu + t_base_imu。
+  -->
+  <link name="livox_imu" />
+  <joint name="base_to_livox_imu" type="fixed">
+    <parent link="base_link" />
+    <child link="livox_imu" />
+    <origin xyz="0.198150552 0.02329 0.291204317"
+            rpy="${lidar_install_roll} ${lidar_install_pitch} ${lidar_install_yaw}" />
+  </joint>
+
+</robot>

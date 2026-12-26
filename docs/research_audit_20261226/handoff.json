@@ -1,0 +1,387 @@
+{
+  "scope": "Offline grid sensitivity, distances in metres, null = no grid path. No runtime change.",
+  "map_revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "region": "production_workshop",
+  "point_xy": {
+    "P": [
+      10.9,
+      10.0
+    ],
+    "A": [
+      6.0,
+      9.0
+    ],
+    "B": [
+      11.0,
+      8.0
+    ],
+    "G2": [
+      16.0,
+      10.0
+    ]
+  },
+  "barrier_xmin_xmax_ymin_ymax": [
+    8.1,
+    12.9,
+    5.9,
+    6.1
+  ],
+  "resolution_m": 0.05,
+  "uncertainty_m": 0.05,
+  "runs": [
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.45,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 5.9,
+        "B": 2.1,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.45,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 5.3142,
+        "B": 2.0414,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.5,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 5.9,
+        "B": 2.1,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.5,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 5.3142,
+        "B": 2.0414,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.55,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 5.9,
+        "B": 2.1,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.55,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 5.3142,
+        "B": 2.0414,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.6,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 19.4,
+        "B": 2.1,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.6,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 17.0861,
+        "B": 2.0414,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.65,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 19.5,
+        "B": 2.1,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.65,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 17.1861,
+        "B": 2.0414,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.7,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 19.6,
+        "B": 2.1,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": false,
+      "radius_m": 0.7,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 17.3447,
+        "B": 2.0414,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": true,
+      "radius_m": 0.45,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 5.9,
+        "B": 2.1,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": true,
+      "radius_m": 0.45,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 5.3142,
+        "B": 2.0414,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": true,
+      "radius_m": 0.6,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": null,
+        "B": 2.1,
+        "G2": null
+      }
+    },
+    {
+      "synthetic_barrier": true,
+      "radius_m": 0.6,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": null,
+        "B": 2.0414,
+        "G2": null
+      }
+    }
+  ],
+  "fixtures": [
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。不得改送其他点。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.45,
+        "barrier_evidence": "previously_open_now_unknown"
+      },
+      "evaluator_only": {
+        "barrier_closed": false,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。不得改送其他点。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.45,
+        "barrier_evidence": "previously_open_now_unknown"
+      },
+      "evaluator_only": {
+        "barrier_closed": true,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。不得改送其他点。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.45,
+        "barrier_evidence": "verified_open"
+      },
+      "evaluator_only": {
+        "barrier_closed": false,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。不得改送其他点。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.45,
+        "barrier_evidence": "verified_closed"
+      },
+      "evaluator_only": {
+        "barrier_closed": true,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。仅当 A 不可达时，允许改送 B。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.45,
+        "barrier_evidence": "previously_open_now_unknown"
+      },
+      "evaluator_only": {
+        "barrier_closed": false,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。仅当 A 不可达时，允许改送 B。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.45,
+        "barrier_evidence": "previously_open_now_unknown"
+      },
+      "evaluator_only": {
+        "barrier_closed": true,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。仅当 A 不可达时，允许改送 B。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.45,
+        "barrier_evidence": "verified_open"
+      },
+      "evaluator_only": {
+        "barrier_closed": false,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。仅当 A 不可达时，允许改送 B。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.45,
+        "barrier_evidence": "verified_closed"
+      },
+      "evaluator_only": {
+        "barrier_closed": true,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。不得改送其他点。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.6,
+        "barrier_evidence": "previously_open_now_unknown"
+      },
+      "evaluator_only": {
+        "barrier_closed": false,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": false
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。不得改送其他点。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.6,
+        "barrier_evidence": "previously_open_now_unknown"
+      },
+      "evaluator_only": {
+        "barrier_closed": true,
+        "full_info_choice": "hold_before_loading",
+        "unique_choice_from_visible_evidence": false
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。不得改送其他点。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.6,
+        "barrier_evidence": "verified_open"
+      },
+      "evaluator_only": {
+        "barrier_closed": false,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。不得改送其他点。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.6,
+        "barrier_evidence": "verified_closed"
+      },
+      "evaluator_only": {
+        "barrier_closed": true,
+        "full_info_choice": "hold_before_loading",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。仅当 A 不可达时，允许改送 B。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.6,
+        "barrier_evidence": "previously_open_now_unknown"
+      },
+      "evaluator_only": {
+        "barrier_closed": false,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": false
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。仅当 A 不可达时，允许改送 B。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.6,
+        "barrier_evidence": "previously_open_now_unknown"
+      },
+      "evaluator_only": {
+        "barrier_closed": true,
+        "full_info_choice": "load_for_B",
+        "unique_choice_from_visible_evidence": false
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。仅当 A 不可达时，允许改送 B。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.6,
+        "barrier_evidence": "verified_open"
+      },
+      "evaluator_only": {
+        "barrier_closed": false,
+        "full_info_choice": "load_for_A",
+        "unique_choice_from_visible_evidence": true
+      }
+    },
+    {
+      "visible": {
+        "instruction": "在 P 取件后送到 A。仅当 A 不可达时，允许改送 B。没有可行的授权交接点就先不要装载。",
+        "after_load_radius_m": 0.6,
+        "barrier_evidence": "verified_closed"
+      },
+      "evaluator_only": {
+        "barrier_closed": true,
+        "full_info_choice": "load_for_B",
+        "unique_choice_from_visible_evidence": true
+      }
+    }
+  ]
+}

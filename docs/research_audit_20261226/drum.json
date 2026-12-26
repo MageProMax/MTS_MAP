@@ -1,0 +1,221 @@
+{
+  "scope": "Offline only, static 2D projection of obstacle specs on v3. No people, fire zones, online sensors, door motion or vehicle dynamics.",
+  "point_xy": {
+    "P": [
+      8.9,
+      -13.6
+    ],
+    "A": [
+      17.5,
+      -17.4
+    ],
+    "B": [
+      11.625,
+      -13.075
+    ]
+  },
+  "drum_index_zero_based": 43,
+  "drum": {
+    "name": "Drum",
+    "kind": "cylinder",
+    "loc": [
+      11.2,
+      -16.4,
+      0.48
+    ],
+    "radius": 0.38,
+    "height": 0.96,
+    "material": "amber",
+    "yaw": 0
+  },
+  "source_sha256": "13df10d4c5923f5ad10b2c5983f50b0d70d36acf9eabcfb5613175d87941f04c",
+  "map_revision": "c98ff4ca8400a518d9ad5cf80986d886734859cefeff201e308a6b8b8bda6cd4",
+  "uncertainty_m": 0.05,
+  "results": [
+    {
+      "drum_present": true,
+      "radius_m": 0.45,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 12.4,
+        "B": 3.5
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.45,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 11.6092,
+        "B": 3.0314
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.5,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": null,
+        "B": 3.6
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.5,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": null,
+        "B": 3.0728
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.55,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": null,
+        "B": 3.7
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.55,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": null,
+        "B": 3.1142
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.6,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": null,
+        "B": 3.8
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.6,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": null,
+        "B": 3.1556
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.65,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": null,
+        "B": null
+      }
+    },
+    {
+      "drum_present": true,
+      "radius_m": 0.65,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": null,
+        "B": null
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.45,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 12.4,
+        "B": 3.5
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.45,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 11.6092,
+        "B": 3.0314
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.5,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 14.3,
+        "B": 3.6
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.5,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 12.5134,
+        "B": 3.0728
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.55,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 14.6,
+        "B": 3.7
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.55,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 12.6962,
+        "B": 3.1142
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.6,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": 14.9,
+        "B": 3.8
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.6,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": 12.9376,
+        "B": 3.1556
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.65,
+      "neighbors": 4,
+      "metres_from_P": {
+        "A": null,
+        "B": null
+      }
+    },
+    {
+      "drum_present": false,
+      "radius_m": 0.65,
+      "neighbors": 8,
+      "metres_from_P": {
+        "A": null,
+        "B": null
+      }
+    }
+  ],
+  "prior_example_positions_with_clutter": {
+    "P": false,
+    "A": false,
+    "B": true
+  }
+}

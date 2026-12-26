@@ -1,0 +1,433 @@
+{
+  "scope": "Synthetic sensitivity only. Fixed approach time, perfect single-bit views, static independent uniform worlds. Compared quantity is a supported destination suggestion, not a signed delivery. Early is an expanded action set.",
+  "worlds": 8,
+  "cases": {
+    "180": {
+      "settings": {
+        "case": "gates_65",
+        "due": 180,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      },
+      "early_optional": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      }
+    },
+    "190": {
+      "settings": {
+        "case": "gates_65",
+        "due": 190,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      },
+      "early_optional": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      }
+    },
+    "195": {
+      "settings": {
+        "case": "gates_65",
+        "due": 195,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      },
+      "early_optional": {
+        "approach": "EARLY_Z",
+        "timely_A_suggestions_out_of_8": 2,
+        "mean_extra_s": 6.5
+      }
+    },
+    "200": {
+      "settings": {
+        "case": "gates_65",
+        "due": 200,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      },
+      "early_optional": {
+        "approach": "EARLY_Z",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 7.75
+      }
+    },
+    "210": {
+      "settings": {
+        "case": "gates_65",
+        "due": 210,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      },
+      "early_optional": {
+        "approach": "EARLY_Z",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 7.75
+      }
+    },
+    "215": {
+      "settings": {
+        "case": "gates_65",
+        "due": 215,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 2,
+        "mean_extra_s": 17.0
+      },
+      "early_optional": {
+        "approach": "EARLY_Z",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 7.75
+      }
+    },
+    "220": {
+      "settings": {
+        "case": "gates_65",
+        "due": 220,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 25.5
+      },
+      "early_optional": {
+        "approach": "EARLY_Z",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 7.75
+      }
+    },
+    "240": {
+      "settings": {
+        "case": "gates_65",
+        "due": 240,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 25.5
+      },
+      "early_optional": {
+        "approach": "EARLY_Z",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 7.75
+      }
+    }
+  },
+  "controls": {
+    "same_cost": {
+      "settings": {
+        "case": "gates_65",
+        "due": 200.0,
+        "to_P": 30.0,
+        "early": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      },
+      "early_optional": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      }
+    },
+    "lost_before_P": {
+      "settings": {
+        "case": "gates_65",
+        "due": 200.0,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 10.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      },
+      "early_optional": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 0,
+        "mean_extra_s": 0.0
+      }
+    },
+    "Z_passively_visible_at_P": {
+      "settings": {
+        "case": "gates_65",
+        "due": 200.0,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "Z",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 3.75
+      },
+      "early_optional": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 3,
+        "mean_extra_s": 3.75
+      }
+    },
+    "empty_geometry": {
+      "settings": {
+        "case": "gates_45",
+        "due": 200.0,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 8,
+        "mean_extra_s": 0.0
+      },
+      "early_optional": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 8,
+        "mean_extra_s": 0.0
+      }
+    },
+    "intermediate_geometry": {
+      "settings": {
+        "case": "gates_60",
+        "due": 200.0,
+        "to_P": 30.0,
+        "early": [
+          9.0,
+          9.0,
+          4.0
+        ],
+        "at_P": [
+          5.0,
+          5.0,
+          24.0
+        ],
+        "early_life": 600.0,
+        "passive": "",
+        "budget": 3
+      },
+      "only_at_P": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 6,
+        "mean_extra_s": 7.5
+      },
+      "early_optional": {
+        "approach": "DIRECT_P",
+        "timely_A_suggestions_out_of_8": 6,
+        "mean_extra_s": 7.5
+      }
+    }
+  },
+  "sweep": {
+    "interval_s": [
+      175,
+      250
+    ],
+    "improved_count": 25,
+    "equal_count": 51,
+    "improved_deadlines_s": [
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217
+    ]
+  }
+}

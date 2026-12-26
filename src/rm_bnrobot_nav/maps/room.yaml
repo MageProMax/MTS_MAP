@@ -1,0 +1,11 @@
+image: room.pgm
+mode: trinary
+resolution: 0.05
+origin:
+- -11.0
+- -7.1000000000000005
+- 0.0
+negate: 0
+occupied_thresh: 0.65
+# Preserve image value 205 as unknown: (255-205)/255 = 0.196078...
+free_thresh: 0.196
